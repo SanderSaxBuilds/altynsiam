@@ -49,10 +49,10 @@
 @media(max-width:760px){:is(#_,html) .st7.st7 img.ic6[src*="30."]{width:104px;height:104px;margin-inline:-4px}}
 /* the name of the shop: warm light walks slowly over the gold */
 .lgw{position:relative;display:block}.lgw>img{display:block}
-.gl{position:absolute;pointer-events:none;background:linear-gradient(105deg,#B9812F 0,#E9C274 12%,#FFF3CF 20%,#EDB48A 28%,#D9A045 40%,#B9812F 50%,#E9C274 62%,#FFF3CF 70%,#EDB48A 78%,#D9A045 90%,#B9812F 100%) 0 0/300% 100%;animation:gl 11s linear infinite}
+i.gl{position:absolute;pointer-events:none;background:linear-gradient(105deg,#B9812F 0,#E9C274 12%,#FFF3CF 20%,#EDB48A 28%,#D9A045 40%,#B9812F 50%,#E9C274 62%,#FFF3CF 70%,#EDB48A 78%,#D9A045 90%,#B9812F 100%) 0 0/300% 100%;animation:gl 11s linear infinite}
 @keyframes gl{to{background-position:-150% 0}}
-.lgw .gl.gl{inset:0;margin:0!important;-webkit-mask:url(a/lockup.svg) 50% 50%/100% 100% no-repeat;mask:url(a/lockup.svg) 50% 50%/100% 100% no-repeat}
-@media(prefers-reduced-motion:reduce){.gl{animation:none}}
+.lgw .gl.gl{inset:0;margin:0!important;-webkit-mask:url(a/lockup.svg?v=1231) 50% 50%/100% 100% no-repeat;mask:url(a/lockup.svg?v=1231) 50% 50%/100% 100% no-repeat}
+@media(prefers-reduced-motion:reduce){i.gl{animation:none}}
 :is(#_,html) .d-allex .fl7.fl7.fl7{background:linear-gradient(rgba(8,6,4,0),rgba(8,6,4,.5) 40%,rgba(0,0,0,0))}
 @media(min-width:761px){.th3.th3>li>.g.f{grid-row:1;grid-column:1}.th3.th3>li>.tt{grid-row:2;grid-column:1}}
 @media(max-width:760px){.c-allex #impegra>.rgx.rgx.rgx{height:min(84vw,372px)}.hp-impegra{background:url(a/x/crown.svg) 50% 8px/66px 99px,linear-gradient(#4A3311,#1D1307)}}

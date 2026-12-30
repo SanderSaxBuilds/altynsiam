@@ -8,8 +8,8 @@
 .mt.crest{width:min(17.5vh,26%);min-width:118px;aspect-ratio:466/832}
 .mt.word{width:100%}
 .mt i{position:absolute;inset:0;overflow:hidden;-webkit-mask:var(--m) 0 0/100% 100%;mask:var(--m) 0 0/100% 100%}
-.mt.crest i{--m:url(a/z/crest-m.webp)}
-.mt.word i{--m:url(a/z/word-m.webp)}
+.mt.crest i{--m:url(a/z/crest-m.webp?v=1231)}
+.mt.word i{--m:url(a/z/word-m.webp?v=1231)}
 .mt b{position:absolute;top:-20%;bottom:-20%;left:0;width:46%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.2) 30%,rgba(255,255,255,.95) 50%,rgba(255,255,255,.2) 70%,transparent);transform:translateX(-130%);animation:shine 9s cubic-bezier(.45,.05,.55,.95) 1.2s infinite}
 .mt.crest b{width:90%;animation-name:shine2}
 .zh .hs{margin:clamp(12px,2vh,22px) auto 0;max-width:30em;font-size:18px;line-height:1.5;color:var(--tx);text-align:center;position:static;width:auto}
