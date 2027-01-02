@@ -1,4 +1,4 @@
-window.PLATES={"h": 48, "top": 8, "first": 10, "bg": [12, 11, 9], "on": [[".zh", 10, 1.2, 0], [".oils", 0, 1, 0.5], [".balms", 1, 0.5, 0.42], [".inh", 2, 0.8, 0.5], [".care", 5, 0.5, 0], [".her", 6, 0.5, 0.36]]};
+window.PLATES={"h": 48, "top": 8, "first": 10, "bg": [12, 11, 9], "on": [[".zh", 10, 1.04, 0], [".oils", 0, 0.87, 0.5], [".balms", 1, 0.8, 0.42], [".inh", 2, 0.7, 0.5], [".care", 5, 0.5, 0], [".her", 6, 0.435, 0.36], [".ad:not(.no)", 8, 0.95, 0.6, 1], [".abh", 9, 0.8, 0.5, 1], [".mk", 2, 0.5, 0.34], [".wd2.pln", 6, 0.5, 0.34], [".own", 8, 0.6, 0.4]]};
 // Quiet upright threads over each department's own dark ground. Every department has a plate, its goods laid side by side, and the threads are one row of it,
 // stretched. Scrolling moves the row over the goods, so the threads shift the way the packs do. a/plates.webp holds the plates one under another.
 (()=>{const R=document.documentElement,P=window.PLATES,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -33,7 +33,7 @@ const im=new Image,go0=(u=>()=>{im.src=u;return im.decode()})((document.currentS
   const m=Math.max(...H.map(s=>s.v.height));if(c.width!==Math.round(w*d)||c.height!==m){c.width=Math.round(w*d);c.height=m}if(n)first()};
  const draw=T=>{for(const s of H){const o=s.e.getBoundingClientRect();if(o.bottom<0||o.top>h)continue;const y=s.v.getBoundingClientRect().top-o.top,k=s.v.height;
   g.viewport(0,0,c.width,k);g.uniform2f(u.Z,w,s.b);g.uniform2f(u.S,d,k/s.b);g.uniform1f(u.N,N);g.uniform1f(u.T,T);g.uniform1f(u.X,Math.max(w,W*1.12));g.uniform1f(u.K,s.k);
-  g.uniform1f(u.R,calm?.3:s.f?.25+scrollY/900:.04+(h-o.top)/(o.height+h)*1.5);g.uniform1f(u.L,s.l-y);g.uniform1f(u.F,w>760?300:200);g.uniform1f(u.Q,s.q[w>760?0:1]);
+  g.uniform1f(u.R,calm?.3:s.f?.25+scrollY/900:.04+(h-o.top)/(o.height+h)*1.5+(s.q[2]?.34*Math.sin(T*.16):0));g.uniform1f(u.L,s.l-y);g.uniform1f(u.F,w>760?300:200);g.uniform1f(u.Q,s.q[w>760?0:1]);
   g.disable(g.BLEND);g.drawArrays(g.TRIANGLES,0,3);s.x.globalCompositeOperation='copy';s.x.drawImage(c,0,c.height-k,c.width,k,0,0,c.width,k)}};
  const f=n=>{if(document.hidden){run=0;return}requestAnimationFrame(f);if(mv>8&&n-last<40)return;last=n;mv++;t0=t0||n;draw((n-t0)/1000)};
  const go=()=>{if(calm)draw(0);else if(!run){run=1;requestAnimationFrame(f)}};

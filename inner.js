@@ -1,6 +1,6 @@
 // Inside pages: the same quiet threads as on the first page. One row of the department's plate, stretched upright. Nothing moves by itself, the row shifts only while the page scrolls.
 (()=>{const R=document.documentElement,calm=matchMedia('(prefers-reduced-motion:reduce)').matches,B=document.body,N=11,PH=48,TOP=8,OWN=10;
-const ON=[['.it',.58,.5],['.dh',.62,.52],['.b7',.5,.36],['.hgt,.as3,.sol,.tee,.ro,.pr,.rk',.6,.42],['*',.5,.36]];
+const LK=document.querySelector('.d-care,.c-care')?1:.87,ON=[['.it',.58*LK,.5],['.dh',.62*LK,.52],['.b7',.5*LK,.36],['.hgt,.as3,.sol,.tee,.ro,.pr,.rk',.6*LK,.42],['*',.5*LK,.36]];
 const D7={oils:0,balms:1,inhalers:2,tea:4,care:5,herbs:6,allex:7,siam:8},dep=e=>{for(const x of [e,e.closest('[class*="d-"]'),B])if(x)for(const k in D7)if(x.classList.contains('d-'+k)||x.classList.contains('c-'+k))return D7[k];return 8};
 let E=[...document.querySelectorAll('main .it,main .s6,main .b7,main .sim,main .dh,main .wy,main .stp,main .nx,#goods .hgt,#goods>.as3,#goods>.sol,#goods>.tee,#goods>.ro,#goods .pr,#goods>.rk')].filter(e=>!e.querySelector(':scope>.rgx,:scope>.bx'));if(!E.length)return;
 const c=document.createElement('canvas'),g=c.getContext('webgl',{alpha:true,premultipliedAlpha:true,antialias:false,depth:false,preserveDrawingBuffer:true,powerPreference:'low-power'});if(!g)return;
