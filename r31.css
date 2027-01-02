@@ -135,3 +135,29 @@
 .ofl{position:absolute;z-index:-1;inset:-70px 0 -40px;pointer-events:none;background:linear-gradient(90deg,rgba(8,9,40,.1),rgba(8,9,40,.24) 40%,rgba(10,10,20,.84) 74%),url(a/x/tulips.webp) 30% 50%/cover;-webkit-mask:linear-gradient(transparent,#000 24%,#000 78%,transparent);mask:linear-gradient(transparent,#000 24%,#000 78%,transparent)}
 :is(#_,html) .plus.qy.qy.qy:not([hidden]){display:inline-grid}:is(#_,html) .b.qy.qy.qy{min-width:0}
 @media(min-width:761px) and (max-width:1180px){.lns .n6,.lns .n7,.lns .n3,.lns .n5{display:none}.lns .n2{left:60%}:is(#_,html) .zh.side.side.side.side .gds{translate:-16px 0;scale:.95}}
+
+/* 2 Jan 12:36: a door to another page is red lacquer, the list button stays dark with gold */
+:is(#_,html) a.b.s.s.s{background:linear-gradient(#9A3123,#701C16);color:#FFF1D6;box-shadow:inset 0 0 0 1px rgba(255,196,140,.34)}
+@media(hover:hover){:is(#_,html) a.b.s.s.s:hover{background:linear-gradient(#AC3A2A,#80231B)}}
+@media(max-width:760px){:is(#_,html) .zh.gd.gd.gd .mt.crest.crest{width:56px;margin-top:-14px}:is(#_,html) .zh.gd.gd.side .gds.gds{translate:calc(-50% + 9.6px) 0}}
+/* the four herb shelves share one place, so nothing moves when a tab is pressed */
+.hps{display:grid;grid-template-columns:minmax(0,1fr)}
+.hps>.hp.hp{grid-area:1/1;min-width:0}@media(max-width:1000px){.hps>.hp.hp.hp{display:block!important}.hps>.hp[hidden]{visibility:hidden;pointer-events:none}}
+@media(min-width:1001px){.hps>.hp[hidden]{display:none}:is(#_,html) .hps .hbt.hbt:not(.h1 *){min-height:90px}}
+@media(max-width:1000px){:is(#_,html) .hps .hbt.hbt{min-height:136px;align-content:start}
+:is(#_,html) .hps .rk.hbs.hbs{--gp:16px;--li:calc((100vw - 2*var(--pad) - var(--gp))/2);padding-block:8px 0}:is(#_,html) .hps .rk.hbs.hbs:is(.h3,.h4){--li:calc((100vw - 2*var(--pad) - var(--gp))/2.28)}
+:is(#_,html) .hps .hbs.hbs.hbs ul.w.w.w{display:flex;align-items:stretch;gap:0 var(--gp);overflow:auto hidden;scrollbar-width:none;scroll-snap-type:x proximity;scroll-padding-inline:var(--pad);overscroll-behavior-x:contain;padding:0 var(--pad) 8px;margin:0;width:100%;max-width:none}.hps .hbs ul.w::-webkit-scrollbar{display:none}
+:is(#_,html) .hps .hbs.hbs.hbs.hbs li.li_,:is(#_,html) .hps .rk.hbs.hbs.hbs li:nth-child(n){flex:0 0 var(--li);width:var(--li);min-width:0;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:var(--sh) 1fr;padding:0;margin:0;scroll-snap-align:start}
+:is(#_,html) .hps .rk.hbs.hbs.hbs li:nth-child(n)::before{content:"";display:block!important;left:0!important;right:calc(-1*var(--gp));top:calc(var(--sh) - 7px);width:auto!important;height:30px;margin:0;translate:none;background:url(a/w/ed-herbs.webp) 0 0/calc((var(--li) + var(--gp))/4) 30px repeat-x}
+:is(#_,html) .hps .rk.hbs.hbs.hbs li:last-child::before{right:0}
+:is(#_,html) .hps .rk.hbs.hbs.hbs li:nth-child(n) .g.f.f.f{grid-area:1/1;align-self:end;justify-self:center}
+:is(#_,html) .hps .rk.hbs.hbs.hbs li:nth-child(n) .nm{grid-area:2/1;display:flex;flex-direction:column;align-items:flex-start}.hps .hbs .nm :is(.plus,.qy){margin-top:auto}
+:is(#_,html) .hps .rk.hbs.hbs.hbs .fx3{display:none}}
+/* the three reasons share one place as well */
+.tks{display:grid;grid-template-columns:minmax(0,1fr)}:is(#_,html) .tks>.rk.rk.rk.rk{grid-area:1/1;display:block!important;min-width:0}.tks>.rk[hidden]{visibility:hidden;pointer-events:none}
+@media(max-width:760px){:is(#_,html) .tks>.rk.rk.rk.rk{--sh:176px!important;--li:calc((100vw - 2*var(--pad) - 16px)/2.2)}:is(#_,html) .tks>#p0.rk.rk.rk.rk{--li:calc((100vw - 2*var(--pad) - 16px)/1.7)}
+:is(#_,html) .tks>.rk.rk.rk ul.w.w.w{display:flex;align-items:stretch;gap:0 16px;overflow:auto hidden;scrollbar-width:none;scroll-snap-type:x proximity;scroll-padding-inline:var(--pad);overscroll-behavior-x:contain;padding:0 var(--pad) 8px;margin:0;width:100%;max-width:none}.tks ul.w::-webkit-scrollbar{display:none}
+:is(#_,html) .tks>.rk.rk.rk.rk li:nth-child(n){flex:0 0 var(--li);width:var(--li);min-width:0;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:var(--sh) auto 1fr auto;padding:0;margin:0;scroll-snap-align:start}
+:is(#_,html) .tks>.rk.rk.rk.rk li:nth-child(n)>.g.f.f{grid-area:1/1;align-self:end;justify-self:start;margin:0;--ph:150px;--mw:96%}:is(#_,html) .tks>.rk.rk.rk.rk li:nth-child(n)>h3{grid-area:2/1;min-height:0;margin:16px 0 0;padding:0}:is(#_,html) .tks>.rk.rk.rk.rk li:nth-child(n)>p{grid-area:3/1;margin:5px 0 14px;padding:0}:is(#_,html) .tks>.rk.rk.rk.rk li:nth-child(n)>:is(.plus,.qy){grid-area:4/1;justify-self:start;margin:0}}
+/* a jar stands on the shelf with its own shadow */
+.hbs .g.f::before{content:"";position:absolute;z-index:-1;left:-3%;right:-3%;bottom:-9px;height:26px;background:radial-gradient(closest-side,rgba(0,0,0,.72),rgba(0,0,0,.34) 55%,transparent);pointer-events:none}

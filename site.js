@@ -51,3 +51,7 @@ const lk=$('.zh .word');if(lk){let t=0;const B=document.body,H=$('.hd'),f=()=>{t
 // threads of light, live.js draws them
 $$('.oils,.balms,.tq,.care,.her,.o2,.wd2+.ad,.dh,.it').forEach(h=>{const i=document.createElement('i');i.className='th';i.setAttribute('aria-hidden','true');i.append(document.createElement('b'),document.createElement('b'));h.classList.add('thh');h.prepend(i)});
 draw()})();
+
+/* 2 Jan: a shelf of another height glides, a filter never pulls the page */
+(()=>{const h=document.querySelector('.hps');if(h)document.querySelectorAll('.pq4 [role=tab]').forEach(b=>{let a=0;const keep=()=>{a=h.offsetHeight};b.addEventListener('pointerdown',keep);b.addEventListener('click',()=>{if(!a||innerWidth<1001||matchMedia('(prefers-reduced-motion:reduce)').matches)return;const z=h.scrollHeight;if(Math.abs(z-a)>4)h.animate([{height:a+'px',overflow:'clip'},{height:z+'px',overflow:'clip'}],{duration:320,easing:'cubic-bezier(.3,.7,.2,1)'});a=0})});
+const s=document.querySelector('.shw');if(s)document.querySelectorAll('[data-f]').forEach(b=>b.addEventListener('pointerdown',()=>{s.style.minHeight=Math.max(s.offsetHeight,parseFloat(s.style.minHeight)||0)+'px'}));addEventListener('resize',()=>{if(s)s.style.minHeight=''})})();
