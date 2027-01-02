@@ -161,3 +161,61 @@
 :is(#_,html) .tks>.rk.rk.rk.rk li:nth-child(n)>.g.f.f{grid-area:1/1;align-self:end;justify-self:start;margin:0;--ph:150px;--mw:96%}:is(#_,html) .tks>.rk.rk.rk.rk li:nth-child(n)>h3{grid-area:2/1;min-height:0;margin:16px 0 0;padding:0}:is(#_,html) .tks>.rk.rk.rk.rk li:nth-child(n)>p{grid-area:3/1;margin:5px 0 14px;padding:0}:is(#_,html) .tks>.rk.rk.rk.rk li:nth-child(n)>:is(.plus,.qy){grid-area:4/1;justify-self:start;margin:0}}
 /* a jar stands on the shelf with its own shadow */
 .hbs .g.f::before{content:"";position:absolute;z-index:-1;left:-3%;right:-3%;bottom:-9px;height:26px;background:radial-gradient(closest-side,rgba(0,0,0,.72),rgba(0,0,0,.34) 55%,transparent);pointer-events:none}
+
+/* ==== 2 Jan, 16:08 to 16:30 */
+/* herb tabs: two ready drawings, one shown. No filter and no motion under the mouse */
+:is(#_,html) .pq4.pq4 .dh6{display:grid;width:50px;height:50px;justify-self:center}
+:is(#_,html) .pq4.pq4 .dh6>img.dh4.dh4.dh4{grid-area:1/1;width:50px;height:50px;filter:none;transition:none;transform:none}
+:is(#_,html) .pq4 .dh6>.dk,:is(#_,html) .pq4 [aria-selected=true] .dh6>img:not(.dk){visibility:hidden}:is(#_,html) .pq4 [aria-selected=true] .dh6>.dk{visibility:visible}
+:is(#_,html) .pq4.pq4 button[role]{transition:box-shadow .16s}
+@media(hover:hover){:is(#_,html) .pq4.pq4 [role][aria-selected=false]:hover{background:linear-gradient(#17432F,#102F21);box-shadow:inset 0 0 0 1px rgba(236,190,100,.85),inset 0 0 0 60px rgba(255,236,180,.045)}:is(#_,html) .pq4.pq4 [role][aria-selected=false]:hover img.dh4.dh4{filter:none}}
+@media(max-width:760px){:is(#_,html) .pq4.pq4 .dh6,:is(#_,html) .pq4.pq4 .dh6>img.dh4.dh4.dh4{width:44px;height:44px}}
+/* what to take: the same, the pictures stay as they are */
+:is(#_,html) .as4.as4 img.dw.dw.dw{filter:none;opacity:1;transition:none}
+/* first screen */
+.gds :is(.p18,.p22,.p08){display:none}
+@media(min-width:1001px){:is(#_,html) .zh.side.side.side.side:not(.win){--N:max(calc(var(--W)*.43),min(500px,calc(var(--W)*.5)));--X:calc(var(--L) + var(--N) + var(--W)*.022)}
+:is(#_,html) .zh.side.side.side.side:not(.win) .mt.crest{height:30%}
+:is(#_,html) .zh.side.side.side.side:not(.win) .gds.gds{right:auto;left:var(--X);width:min(calc(var(--W)*.565),calc(100vw - 50vw + var(--W)/2 - var(--N) - var(--W)*.022 - 26px));translate:none;scale:none}
+:is(#_,html) .zh.side.side.side.side .gds.gds .p05{width:31cqw;left:-1cqw;bottom:4cqw}
+:is(#_,html) .zh.side.side.side.side .gds.gds .p12{width:16.6cqw;left:-1cqw;bottom:-4.4cqw}
+:is(#_,html) .zh.side.side.side.side .gds.gds .p26{width:25.5cqw;left:24.6cqw;bottom:.6cqw}
+:is(#_,html) .zh.side.side.side.side .gds.gds .p33{width:20.5cqw;left:43.6cqw;bottom:4.2cqw}
+:is(#_,html) .zh.side.side.side.side .gds.gds .p18{display:block;width:28.4cqw;left:60.4cqw;bottom:4.2cqw}
+:is(#_,html) .zh.side.side.side.side .gds.gds .p25{width:20cqw;left:82.6cqw;bottom:1.4cqw}
+:is(#_,html) .zh.side.side.side.side .gds.gds .p20{width:24.6cqw;left:41.4cqw;bottom:-5cqw}
+:is(#_,html) .zh.side.side.side.side .gds.gds .p08{display:block;width:26cqw;left:67.4cqw;bottom:-5.2cqw}}
+/* a wide screen (iMac): the same table, wider, one more box, the whole of it in the middle of the screen */
+@media(min-width:1800px){:is(#_,html) .zh.side.side.side.side:not(.win){--W:min(100vw - 400px,1600px,164vh);--N:calc(var(--W)*.405);--X:calc(var(--L) + var(--N) + var(--W)*.03)}
+:is(#_,html) .zh.side.side.side.side:not(.win) .mt.crest{height:32%}
+:is(#_,html) .zh.side.side.side.side:not(.win) .gds.gds{width:calc(var(--W)*.475)}
+:is(#_,html) .zh.side.side.side.side .gds.gds .p22{display:block;width:23.5cqw;left:96.5cqw;bottom:4.2cqw}}
+/* the big ginger jar stands over its own words, and the hall stands round the jar */
+@media(min-width:1001px){:is(#_,html) .sec.balms.balms.balms .bl.bl{--bc:calc(var(--pad) + (100% - var(--pad))/2)}
+:is(#_,html) .sec.balms.balms.balms .bl.bl .st.st{padding-left:var(--pad);--mw:100%}
+:is(#_,html) .sec.balms.balms.balms.balms:before{width:auto;left:calc(var(--pad) + (50vw - var(--pad))/2 - 27vw);right:auto;inline-size:54vw;-webkit-mask:linear-gradient(90deg,transparent,#000 24%,#000 70%,transparent),linear-gradient(transparent,#000 14%,#000 82%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent,#000 24%,#000 70%,transparent),linear-gradient(transparent,#000 14%,#000 82%,transparent);mask-composite:intersect}}
+/* footer: the line sits in the middle under the logo */
+@media(min-width:761px){:is(#_,html) .ft .in>div:first-child{width:fit-content;justify-self:start;display:block;text-align:center}:is(#_,html) .ft .in>div:first-child p{margin:14px auto 0;text-wrap:balance}:is(#_,html) .ft .lgf{margin-inline:auto}}
+/* about: no plants in the middle, the name as the light at the end of the hall */
+.grd.grd .q5,.grd.grd .q6{display:none}@media(min-width:761px){.grd .q1{left:calc(50% - 1060px)}.grd .q2{right:calc(50% - 1040px)}}
+.lk{position:relative;display:grid;justify-items:center}.lk span{position:relative;display:block;line-height:0}.lk img{display:block;width:100%;height:auto}
+.lk i{position:absolute;inset:0;overflow:hidden;-webkit-mask:var(--m) 0 0/100% 100%;mask:var(--m) 0 0/100% 100%}.lc i{--m:url(a/z/crest-m.webp?v=1231)}.lw3 i{--m:url(a/z/word-m.webp?v=1231)}
+.lk i b{position:absolute;top:-20%;bottom:-20%;left:0;width:34%;background:linear-gradient(90deg,transparent,rgba(255,252,236,.85),transparent);transform:translate3d(-130%,0,0) skewX(-16deg);animation:lks 11s 1.2s cubic-bezier(.4,0,.3,1) infinite}.lw3 i b{animation-delay:1.7s;width:20%}
+@keyframes lks{0%{transform:translate3d(-130%,0,0) skewX(-16deg)}22%,100%{transform:translate3d(520%,0,0) skewX(-16deg)}}
+.lc{width:min(var(--ch)*.56,46%)}.lw3{width:100%;margin-top:16px}.lk img.lr3{width:100%;margin-top:10px;transform:scaleY(-1);opacity:.2;filter:blur(1.6px);-webkit-mask:linear-gradient(transparent 20%,#000);mask:linear-gradient(transparent 20%,#000)}
+@media(min-width:761px){:is(#_,html) .abh.abh{--lw:min(600px,42vw);--ch:clamp(210px,38svh,370px)}
+:is(#_,html) .abh .w.w{grid-template-columns:minmax(0,1fr) var(--lw);gap:clamp(24px,4vw,64px);text-align:left;padding-block:24px 40px}
+.hal.hal{right:auto;left:calc(100% - var(--pad) - var(--lw)/2);translate:-50% 0;height:calc(100% + 90px);-webkit-mask:linear-gradient(90deg,transparent,#000 22%,#000 78%,transparent),linear-gradient(#000 76%,transparent);mask:linear-gradient(90deg,transparent,#000 22%,#000 78%,transparent),linear-gradient(#000 76%,transparent);-webkit-mask-composite:source-in;mask-composite:intersect}
+.hal.hal:after{background:radial-gradient(24% 34% at 50% 40%,rgba(255,176,70,.5),rgba(214,110,28,.2) 52%,transparent),linear-gradient(transparent 40%,rgba(12,6,3,.62) 66%,rgba(12,6,3,.5))}
+:is(#_,html) .abh h1{font-size:clamp(36px,4vw,66px);line-height:1.04;letter-spacing:-.012em}:is(#_,html) .abh .ld{font-size:clamp(17px,1.3vw,20px);margin-top:20px;max-width:33em}:is(#_,html) .abh .ac{justify-content:flex-start;margin-top:26px}
+.lc{filter:drop-shadow(0 0 34px rgba(255,170,60,.42))}
+.lns .n2{left:51%}.lns .n4{left:94%}.lns .n1{left:97.5%}.lns :is(.n3,.n5,.n7){display:none}}
+@media(min-width:1800px){.lns .n3{display:block;left:84%}.lns .n5{display:block;left:89%}.lns .n7{display:block;left:12%}}
+@media(max-width:760px){:is(#_,html) .abh .w>.lk{--ch:170px;display:grid;width:min(300px,78vw);justify-self:center;order:-1;margin-bottom:16px;grid-column:1}.lw3{margin-top:10px}.lk img.lr3{display:none}.lc{width:96px}}
+@media(prefers-reduced-motion:reduce){.lk i b{animation:none}}
+
+@media(min-width:761px) and (max-width:1699px){.lns .n2,.lns .n6{display:none}}
+@media(min-width:480px) and (max-width:760px){:is(#_,html) .abh .ld.ld{justify-self:center}:is(#_,html) .abh .ac.ac{flex-wrap:nowrap}:is(#_,html) .abh .ac.ac .b{flex:1 1 0}}
+/* low windows: the line over the buttons stays clear of them */
+@media(min-width:761px) and (max-height:680px){:is(#_,html) .zh.side.side.side:not(.win) .lk2,:is(#_,html) .zh.side.side.side:not(.win) p{font-size:15.5px;line-height:1.4;max-width:none}}
+@media(min-width:761px) and (max-height:480px){:is(#_,html) .zh.side.side.side:not(.win) p{display:none}}
